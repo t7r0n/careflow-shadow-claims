@@ -1,0 +1,48 @@
+{
+  "company": "Amigo AI",
+  "company_slug": "amigo-ai",
+  "repo": "careflow-shadow-claims",
+  "package": "careflow_shadow_claims",
+  "cli": "careflow-shadow-claims",
+  "title": "Careflow Shadow Claims",
+  "problem": "healthcare AI infrastructure needs deployment evidence that separates patient benefit, provider workload, and unsafe automation drift.",
+  "direction": "A local evaluation harness that replays synthetic care-agent workflows, scores provider time saved, flags unsafe patient-facing recommendations, and emits an audit packet for healthcare AI deployment reviews.",
+  "why": "Amigo positions itself as healthcare AI infrastructure that directly serves patients and providers. The project gives a CTO a concrete reliability and deployment-readiness surface rather than a generic chatbot demo.",
+  "terms": [
+    "healthcare",
+    "infrastructure",
+    "needs",
+    "deployment",
+    "separates",
+    "patient",
+    "benefit",
+    "provider",
+    "workload",
+    "unsafe",
+    "automation",
+    "drift",
+    "evaluation",
+    "harness",
+    "replays",
+    "synthetic",
+    "care-agent",
+    "workflows"
+  ],
+  "metrics": [
+    "healthcare_coverage",
+    "infrastructure_risk",
+    "needs_precision",
+    "deployment_latency"
+  ],
+  "failure_modes": [
+    "healthcare_drift",
+    "infrastructure_gap",
+    "needs_misroute",
+    "deployment_blindspot"
+  ],
+  "sources": [
+    "https://www.amigo.ai/about",
+    "https://www.employbl.com/companies/Amigo-AI"
+  ],
+  "github_url": "https://github.com/t7r0n/careflow-shadow-claims"
+}
