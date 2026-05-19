@@ -1,2 +1,0 @@
-[console_scripts]
-careflow-shadow-claims = careflow_shadow_claims.cli:main
