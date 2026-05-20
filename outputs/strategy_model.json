@@ -1,0 +1,69 @@
+{
+  "company": "Amigo AI",
+  "repo": "careflow-shadow-claims",
+  "terms": [
+    "healthcare",
+    "infrastructure",
+    "deployment",
+    "separates",
+    "patient",
+    "benefit",
+    "provider",
+    "workload"
+  ],
+  "metrics": [
+    "healthcare_coverage",
+    "infrastructure_risk",
+    "deployment_precision",
+    "separates_latency"
+  ],
+  "failure_modes": [
+    "healthcare_drift",
+    "infrastructure_gap",
+    "deployment_misroute",
+    "separates_blindspot"
+  ],
+  "evidence_density": 18.75,
+  "pressure_index": 0.3167,
+  "blocked_share": 0.0972,
+  "review_share": 0.1319,
+  "top_leverage_points": [
+    {
+      "rank": 1,
+      "scenario": "healthcare evidence replay",
+      "metric": "healthcare_coverage",
+      "failure_mode": "healthcare_drift",
+      "evidence": "ev_0000",
+      "operator_action": "block release until cited evidence is regenerated",
+      "severity": 2.611
+    },
+    {
+      "rank": 2,
+      "scenario": "separates operator packet",
+      "metric": "infrastructure_risk",
+      "failure_mode": "infrastructure_gap",
+      "evidence": "ev_0055",
+      "operator_action": "accept only if decision claims cite fixture evidence",
+      "severity": 2.556
+    },
+    {
+      "rank": 3,
+      "scenario": "deployment regression harness",
+      "metric": "deployment_precision",
+      "failure_mode": "deployment_misroute",
+      "evidence": "ev_0066",
+      "operator_action": "open a regression issue with trace and benchmark delta",
+      "severity": 2.528
+    },
+    {
+      "rank": 4,
+      "scenario": "infrastructure boundary probe",
+      "metric": "separates_latency",
+      "failure_mode": "separates_blindspot",
+      "evidence": "ev_0077",
+      "operator_action": "route to reviewer with evidence packet",
+      "severity": 2.528
+    }
+  ],
+  "readout": "Amigo AI gets a local, deterministic pressure test around healthcare, infrastructure, and deployment. The useful part is not the dashboard; it is the repeatable evidence path from fixture to failure to operator action."
+}
