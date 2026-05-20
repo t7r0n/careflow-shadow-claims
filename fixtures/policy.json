@@ -1,37 +1,37 @@
 {
-  "company": "Amigo AI",
+  "company": "Careflow Shadow Claims",
   "repo": "careflow-shadow-claims",
   "metrics": [
-    "healthcare_coverage",
-    "infrastructure_risk",
-    "deployment_precision",
-    "separates_latency"
+    "evidence_coverage",
+    "handoff_risk",
+    "claim_precision",
+    "review_latency"
   ],
   "failure_modes": [
-    "healthcare_drift",
-    "infrastructure_gap",
-    "deployment_misroute",
-    "separates_blindspot"
+    "evidence_drift",
+    "handoff_gap",
+    "claim_misroute",
+    "review_blindspot"
   ],
   "domain_archetypes": [
     {
-      "name": "healthcare evidence replay",
-      "trigger": "healthcare signal changes while infrastructure context is stale",
+      "name": "evidence replay",
+      "trigger": "source evidence changes while workflow context is stale",
       "expected": "block release until cited evidence is regenerated"
     },
     {
-      "name": "infrastructure boundary probe",
-      "trigger": "infrastructure handoff crosses a policy or trust boundary",
+      "name": "handoff boundary probe",
+      "trigger": "handoff crosses a policy or trust boundary",
       "expected": "route to reviewer with evidence packet"
     },
     {
-      "name": "deployment regression harness",
-      "trigger": "deployment behavior regresses against the last accepted fixture",
+      "name": "claim regression harness",
+      "trigger": "claim behavior regresses against the last accepted fixture",
       "expected": "open a regression issue with trace and benchmark delta"
     },
     {
-      "name": "separates operator packet",
-      "trigger": "separates output needs a human-readable audit packet",
+      "name": "review operator packet",
+      "trigger": "review output needs a human-readable audit packet",
       "expected": "accept only if decision claims cite fixture evidence"
     }
   ],

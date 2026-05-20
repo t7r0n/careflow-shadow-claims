@@ -1,7 +1,7 @@
 [project]
 name = "careflow-shadow-claims"
 version = "0.1.0"
-description = "A local evaluation harness that replays synthetic care-agent workflows, scores provider time saved, flags unsafe patient-facing recommendati"
+description = "A local evaluation harness that replays synthetic care-agent workflows, scores provider time saved, flags unsafe patient"
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [

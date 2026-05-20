@@ -1,70 +1,61 @@
 {
-  "company": "Amigo AI",
-  "company_slug": "amigo-ai",
+  "company": "Careflow Shadow Claims",
+  "company_slug": "careflow-shadow-claims",
   "repo": "careflow-shadow-claims",
   "package": "careflow_shadow_claims",
   "cli": "careflow-shadow-claims",
   "title": "Careflow Shadow Claims",
   "problem": "healthcare AI infrastructure needs deployment evidence that separates patient benefit, provider workload, and unsafe automation drift.",
   "direction": "A local evaluation harness that replays synthetic care-agent workflows, scores provider time saved, flags unsafe patient-facing recommendations, and emits an audit packet for healthcare AI deployment reviews.",
-  "why": "Amigo positions itself as healthcare AI infrastructure that directly serves patients and providers. The project gives a CTO a concrete reliability and deployment-readiness surface rather than a generic chatbot demo.",
+  "why": "This repository is intentionally project-branded rather than company-branded. It focuses on deterministic replay, source-grounded analysis, and reviewer-visible evidence paths.",
   "terms": [
-    "healthcare",
-    "infrastructure",
-    "deployment",
-    "separates",
-    "patient",
-    "benefit",
-    "provider",
-    "workload",
-    "unsafe",
-    "automation",
-    "drift",
-    "evaluation",
-    "harness",
-    "replays",
-    "synthetic",
-    "care-agent",
-    "workflows",
-    "scores"
+    "evidence",
+    "workflow",
+    "review",
+    "claims",
+    "fixtures",
+    "replay",
+    "handoff",
+    "trace",
+    "policy",
+    "decision",
+    "coverage",
+    "latency"
   ],
   "metrics": [
-    "healthcare_coverage",
-    "infrastructure_risk",
-    "deployment_precision",
-    "separates_latency"
+    "evidence_coverage",
+    "handoff_risk",
+    "claim_precision",
+    "review_latency"
   ],
   "failure_modes": [
-    "healthcare_drift",
-    "infrastructure_gap",
-    "deployment_misroute",
-    "separates_blindspot"
+    "evidence_drift",
+    "handoff_gap",
+    "claim_misroute",
+    "review_blindspot"
   ],
   "archetypes": [
     {
-      "name": "healthcare evidence replay",
-      "trigger": "healthcare signal changes while infrastructure context is stale",
+      "name": "evidence replay",
+      "trigger": "source evidence changes while workflow context is stale",
       "expected": "block release until cited evidence is regenerated"
     },
     {
-      "name": "infrastructure boundary probe",
-      "trigger": "infrastructure handoff crosses a policy or trust boundary",
+      "name": "handoff boundary probe",
+      "trigger": "handoff crosses a policy or trust boundary",
       "expected": "route to reviewer with evidence packet"
     },
     {
-      "name": "deployment regression harness",
-      "trigger": "deployment behavior regresses against the last accepted fixture",
+      "name": "claim regression harness",
+      "trigger": "claim behavior regresses against the last accepted fixture",
       "expected": "open a regression issue with trace and benchmark delta"
     },
     {
-      "name": "separates operator packet",
-      "trigger": "separates output needs a human-readable audit packet",
+      "name": "review operator packet",
+      "trigger": "review output needs a human-readable audit packet",
       "expected": "accept only if decision claims cite fixture evidence"
     }
   ],
-  "sources": [
-    "https://www.amigo.ai/about",
-    "https://www.employbl.com/companies/Amigo-AI"
-  ],
+  "sources": [],
   "github_url": "https://github.com/t7r0n/careflow-shadow-claims"
 }

@@ -1,13 +1,13 @@
-# Operator Brief: Amigo AI
+# Operator Brief: Careflow Shadow Claims
 
-Amigo AI gets a local, deterministic pressure test around healthcare, infrastructure, and deployment. The useful part is the repeatable evidence path from fixture to failure to operator action.
+This local harness runs a deterministic pressure test around evidence, workflow, and review. The useful part is the repeatable evidence path from fixture to failure to operator action.
 
 ## Highest-leverage checks
 
-- healthcare evidence replay -> block release until cited evidence is regenerated (healthcare_coverage, evidence ev_0000).
-- separates operator packet -> accept only if decision claims cite fixture evidence (infrastructure_risk, evidence ev_0055).
-- deployment regression harness -> open a regression issue with trace and benchmark delta (deployment_precision, evidence ev_0066).
-- infrastructure boundary probe -> route to reviewer with evidence packet (separates_latency, evidence ev_0077).
+- evidence replay -> block release until cited evidence is regenerated (evidence_coverage, evidence ev_0088).
+- review operator packet -> accept only if decision claims cite fixture evidence (handoff_risk, evidence ev_0143).
+- claim regression harness -> open a regression issue with trace and benchmark delta (claim_precision, evidence ev_0066).
+- handoff boundary probe -> route to reviewer with evidence packet (review_latency, evidence ev_0033).
 
 ## What makes this useful
 
