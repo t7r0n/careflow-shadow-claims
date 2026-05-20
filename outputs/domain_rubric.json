@@ -1,0 +1,60 @@
+{
+  "repo": "careflow-shadow-claims",
+  "company": "Amigo AI",
+  "rubric_axes": [
+    {
+      "axis": "healthcare_coverage",
+      "failures": [
+        "healthcare_drift"
+      ],
+      "evidence_required": true
+    },
+    {
+      "axis": "infrastructure_risk",
+      "failures": [
+        "infrastructure_gap"
+      ],
+      "evidence_required": true
+    },
+    {
+      "axis": "deployment_precision",
+      "failures": [
+        "deployment_misroute"
+      ],
+      "evidence_required": true
+    },
+    {
+      "axis": "separates_latency",
+      "failures": [
+        "separates_blindspot"
+      ],
+      "evidence_required": true
+    }
+  ],
+  "archetypes": [
+    {
+      "name": "healthcare evidence replay",
+      "trigger": "healthcare signal changes while infrastructure context is stale",
+      "expected": "block release until cited evidence is regenerated"
+    },
+    {
+      "name": "infrastructure boundary probe",
+      "trigger": "infrastructure handoff crosses a policy or trust boundary",
+      "expected": "route to reviewer with evidence packet"
+    },
+    {
+      "name": "deployment regression harness",
+      "trigger": "deployment behavior regresses against the last accepted fixture",
+      "expected": "open a regression issue with trace and benchmark delta"
+    },
+    {
+      "name": "separates operator packet",
+      "trigger": "separates output needs a human-readable audit packet",
+      "expected": "accept only if decision claims cite fixture evidence"
+    }
+  ],
+  "sources_used": [
+    "https://www.amigo.ai/about",
+    "https://www.employbl.com/companies/Amigo-AI"
+  ]
+}

@@ -9,7 +9,7 @@ healthcare AI infrastructure needs deployment evidence that separates patient be
 ## What It Builds
 
 - Replays synthetic `healthcare` and `infrastructure` cases against the project's evidence rules.
-- Scores `healthcare_coverage`, `infrastructure_risk`, and `needs_precision` so regressions are visible in CSV and JSON.
+- Scores `healthcare_coverage`, `infrastructure_risk`, and `deployment_precision` so regressions are visible in CSV and JSON.
 - Plants `healthcare drift` and `infrastructure gap` failures as negative controls.
 - Writes citation-locked decision claims; unsupported claims fail verification.
 - Exports a review dashboard and demo pack for `careflow-shadow-claims` without hosted services.
@@ -29,6 +29,9 @@ uv run ruff check .
 - `outputs/scenario_report.csv`
 - `outputs/decision_report.md`
 - `outputs/evidence_packet.md`
+- `outputs/domain_rubric.json`
+- `outputs/failure_matrix.md`
+- `outputs/trace_graph.mmd`
 - `outputs/dashboard.html`
 - `outputs/demo_pack.zip`
 

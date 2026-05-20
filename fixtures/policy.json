@@ -4,14 +4,36 @@
   "metrics": [
     "healthcare_coverage",
     "infrastructure_risk",
-    "needs_precision",
-    "deployment_latency"
+    "deployment_precision",
+    "separates_latency"
   ],
   "failure_modes": [
     "healthcare_drift",
     "infrastructure_gap",
-    "needs_misroute",
-    "deployment_blindspot"
+    "deployment_misroute",
+    "separates_blindspot"
+  ],
+  "domain_archetypes": [
+    {
+      "name": "healthcare evidence replay",
+      "trigger": "healthcare signal changes while infrastructure context is stale",
+      "expected": "block release until cited evidence is regenerated"
+    },
+    {
+      "name": "infrastructure boundary probe",
+      "trigger": "infrastructure handoff crosses a policy or trust boundary",
+      "expected": "route to reviewer with evidence packet"
+    },
+    {
+      "name": "deployment regression harness",
+      "trigger": "deployment behavior regresses against the last accepted fixture",
+      "expected": "open a regression issue with trace and benchmark delta"
+    },
+    {
+      "name": "separates operator packet",
+      "trigger": "separates output needs a human-readable audit packet",
+      "expected": "accept only if decision claims cite fixture evidence"
+    }
   ],
   "minimum_cases": 144,
   "requires_evidence_markers": true
