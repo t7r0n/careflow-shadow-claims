@@ -1,6 +1,6 @@
 # Operator Brief: Amigo AI
 
-Amigo AI gets a local, deterministic pressure test around healthcare, infrastructure, and deployment. The useful part is not the dashboard; it is the repeatable evidence path from fixture to failure to operator action.
+Amigo AI gets a local, deterministic pressure test around healthcare, infrastructure, and deployment. The useful part is the repeatable evidence path from fixture to failure to operator action.
 
 ## Highest-leverage checks
 
